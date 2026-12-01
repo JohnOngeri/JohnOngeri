@@ -82,6 +82,16 @@ Python OOP, SQL schema design, SQLAlchemy, networking, scripting.
 
 ---
 
+## Open source contributions
+
+Pull requests I have opened in other people's projects.
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [canonical/canonical.com](https://github.com/canonical/canonical.com) | [Link "What is" pages from data product pages](https://github.com/canonical/canonical.com/pull/3156) | In review |
+
+---
+
 ## Stack
 
 **Languages** TypeScript, Python, Dart, JavaScript, SQL, Shell
