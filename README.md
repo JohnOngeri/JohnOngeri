@@ -89,6 +89,8 @@ Pull requests I have opened in other people's projects.
 | Project | Contribution | Status |
 | --- | --- | --- |
 | [canonical/canonical.com](https://github.com/canonical/canonical.com) | [Link "What is" pages from data product pages](https://github.com/canonical/canonical.com/pull/3156) | In review |
+| [open-telemetry/opentelemetry-ebpf-instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) | [Document runtime-metric feature selection types](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4416) | In review |
+| [open-telemetry/opentelemetry-ebpf-instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) | [Add package overview for instrumenter](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4417) | In review |
 
 ---
 
